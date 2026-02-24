@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557490269812",
+    "project_id": "nevera-inteligente-637b1",
+    "storage_bucket": "nevera-inteligente-637b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557490269812:android:143172e950cd6f35a2ab21",
+        "android_client_info": {
+          "package_name": "com.example.neverainteligente"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUxNh_hJ8MtnPK-zsVZwtMoSCql51zt6Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

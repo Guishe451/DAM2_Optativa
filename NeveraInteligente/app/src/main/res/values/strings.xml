@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NeveraInteligente</string>
+    <string-array name="unit_array">
+        <item>[Unit]</item>
+        <item>units</item>
+        <item>kg</item>
+        <item>grams</item>
+        <item>liters</item>
+        <item>mL</item>
+        <item>packs</item>
+    </string-array>
+
+    <string-array name="category_array">
+        <item>[Category]</item>
+        <item>General</item>
+        <item>Dairy</item>
+        <item>Meat</item>
+        <item>Vegetables</item>
+        <item>Fruit</item>
+        <item>Cereals</item>
+        <item>Drinks</item>
+    </string-array>
+
+</resources>
